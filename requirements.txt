@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+scikit-learn
+mysql-connector-python
+python-dotenv
